@@ -1,0 +1,3 @@
+#!/bin/bash
+echo "Listing EC2 Instances..."
+aws ec2 describe-instances
